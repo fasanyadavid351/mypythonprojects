@@ -1,0 +1,12 @@
+fname = input("Enter your first name: ")
+lname = input("Enter your last name: ")
+age = input("Enter your age: ")
+grade = input("Enter your grade: ")
+city = input("Enter your city: ")
+
+print("hello", fname)
+print("your full name is", fname, lname)
+print('your full name can also be written as', lname + " " + fname)
+print("and you are", age, "years old")
+print("your grade is", grade)
+print("and you reside in", city)
